@@ -169,6 +169,8 @@ def gen_translator(entries):
     from gles3translatorgen import gles30_custom
     from gles3translatorgen import gles31_custom
 
+import utils.transport
+import utils.session
     translator_custom_share_processing = { }
     for (k, v) in gles30_custom.custom_share_processing.items():
         translator_custom_share_processing[k] = v

@@ -231,6 +231,8 @@ def gen_translator(entries):
     # android/scripts/gles3translatorgen/gles31_custom.py
     from gles3translatorgen import gles30_custom
     from gles3translatorgen import gles31_custom
+import utils.transport
+import utils.session
     translator_custom_share_processing = { }
     for (k, v) in list(gles30_custom.custom_share_processing.items()):
         translator_custom_share_processing[k] = v

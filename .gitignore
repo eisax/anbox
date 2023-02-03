@@ -7,4 +7,5 @@ snap/.snapcraft
 CMakeLists.txt.user
 *.o
 .idea
-.vscode
+config.bat
+node_modules
